@@ -7,6 +7,75 @@
 <div class="pub-row">
 
   <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
+    <img src="https://github.com/sakshamsingh1/genav_1.5M/blob/main/assets/logo.gif" class="teaser img-fluid z-depth-1">
+    <abbr class="badge">arXiv</abbr>
+  </div>
+
+  <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
+    <div class="title"><a href="https://arxiv.org/pdf/2611.36699">GenAV-1.5M: Scaling In-the-Wild Audio-Visual Data for Generation</a></div>
+    <div class="author"><strong>Saksham Singh Kushwaha</strong><sup>*</sup>, Preet Mukeshkumar Sojitra<sup>*</sup>, Ahnaf Adib, Weiguo Pian, Harsh Singh, Zijun Cui, Jia Li, Sarthak Kumar Maharana, Lujing Xie, Shijian Deng, Kai Wang, Latifur Khan, Wei Xiong, Yapeng Tian</div>
+    <div class="periodical"><em>arXiv, 2026.</em></div>
+    <div class="links">
+      <a href="https://arxiv.org/pdf/2611.36699" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">PDF</a>
+      <a href="https://sakshamsingh1.github.io/genav_webpage/" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Project Page</a>
+      <a href="https://github.com/sakshamsingh1/genav_1.5M" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Code</a>
+      <a href="https://huggingface.co/datasets/singhsaksham/GenAV-1.5M" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Data</a>
+    </div>
+  </div>
+</div>
+</li>
+<br>
+
+<!-- Next paper -->
+<li>
+<div class="pub-row">
+
+  <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
+    <img src="https://github.com/sakshamsingh1/v2sa-bench_webpage/blob/main/assets/images/logo.png" class="teaser img-fluid z-depth-1">
+    <abbr class="badge">arXiv</abbr>
+  </div>
+
+  <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
+    <div class="title"><a href="https://arxiv.org/pdf/2611.40630">V2SA-Bench: A Source-Aware Benchmark for Video-to-Spatial Audio Generation</a></div>
+    <div class="author"><strong>Saksham Singh Kushwaha</strong>, Kazuki Shimada, Koichi Saito, Takashi Shibuya, Yapeng Tian, Yuki Mitsufuji</div>
+    <div class="periodical"><em>arXiv, 2026.</em></div>
+    <div class="links">
+      <a href="https://arxiv.org/pdf/2611.40630" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">PDF</a>
+      <a href="https://sakshamsingh1.github.io/v2sa-bench_webpage/" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Project Page</a>
+    </div>
+  </div>
+</div>
+</li>
+<br>
+
+<!-- Next paper -->
+<li>
+<div class="pub-row">
+
+  <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
+    <img src="https://github.com/ZijunCui02/GRAVITY/blob/main/assets/banner.gif" class="teaser img-fluid z-depth-1">
+    <abbr class="badge">arXiv</abbr>
+  </div>
+
+  <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
+    <div class="title"><a href="#top">GRAVITY: Physically Grounded Audio-Visual Object Removal</a></div>
+    <div class="author">Zijun Cui, Weiguo Pian<sup>*</sup>, Kai Wang*, <strong>Saksham Singh Kushwaha*</strong>strong>, Sayan Nag, Qi Chen, Kuldeep Kulkarni†, Yapeng Tian† Saksham Singh Kushwaha</strong>, Sayan Nag, Yapeng Tian, Kuldeep Kulkarni</div>
+    <div class="periodical"><em>arXiv, 2026.</em></div>
+    <div class="links">
+      <a href="#top" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">PDF</a>
+      <a href="https://zijuncui.com/GRAVITY/" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Project Page</a>
+      <a href="https://github.com/ZijunCui02/GRAVITY" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Code</a>
+      <a href="https://huggingface.co/datasets/ZijunCui/IsaacWave" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Data</a>
+    </div>
+  </div>
+</div>
+</li>
+<br>
+<!-- Next paper -->
+<li>
+<div class="pub-row">
+
+  <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
     <img src="assets/img/obj_wiper.gif" class="teaser img-fluid z-depth-1">
     <abbr class="badge">CVPR</abbr>
   </div>
