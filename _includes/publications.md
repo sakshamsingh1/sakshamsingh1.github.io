@@ -59,7 +59,7 @@
 
   <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
     <div class="title"><a href="#top">GRAVITY: Physically Grounded Audio-Visual Object Removal</a></div>
-    <div class="author">Zijun Cui, Weiguo Pian<sup>*</sup>, Kai Wang*, <strong>Saksham Singh Kushwaha*</strong>strong>, Sayan Nag, Qi Chen, Kuldeep Kulkarni†, Yapeng Tian† Saksham Singh Kushwaha</strong>, Sayan Nag, Yapeng Tian, Kuldeep Kulkarni</div>
+    <div class="author">Zijun Cui, Weiguo Pian<sup>*</sup>, Kai Wang<sup>*</sup>, <strong>Saksham Singh Kushwaha</strong><sup>*</sup>, Sayan Nag, Qi Chen, Kuldeep Kulkarni<sup>†</sup>, Yapeng Tian<sup>†</sup></div>
     <div class="periodical"><em>arXiv, 2026; PhysWorldAI NeurIPSW, 2026</em></div>
     <div class="links">
       <a href="#top" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">PDF</a>
