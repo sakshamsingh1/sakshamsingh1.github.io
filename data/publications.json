@@ -1,0 +1,380 @@
+{
+  "publications": [
+    {
+      "id": "genav",
+      "title": "GenAV-1.5M: Scaling In-the-Wild Audio-Visual Data for Generation",
+      "image": "assets/publication-genav.gif",
+      "summary": "A large-scale in-the-wild audio-visual dataset for generation.",
+      "authors": "Saksham Singh Kushwaha*, Preet Mukeshkumar Sojitra*, Ahnaf Adib, Weiguo Pian, Harsh Singh, Zijun Cui, Jia Li, Sarthak Kumar Maharana, Lujing Xie, Shijian Deng, Kai Wang, Latifur Khan, Wei Xiong, Yapeng Tian",
+      "venue": "arXiv, 2026.",
+      "links": [
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2611.36699"
+        },
+        {
+          "label": "Project Page",
+          "url": "https://sakshamsingh1.github.io/genav_webpage/"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/sakshamsingh1/genav_1.5M"
+        },
+        {
+          "label": "Data",
+          "url": "https://huggingface.co/datasets/singhsaksham/GenAV-1.5M"
+        }
+      ],
+      "image_width": 480,
+      "image_height": 270,
+      "contribution": "lead",
+      "image_still": "assets/publication-genav-still.jpg"
+    },
+    {
+      "id": "v2sa-bench",
+      "title": "V2SA-Bench: A Source-Aware Benchmark for Video-to-Spatial Audio Generation",
+      "image": "assets/publication-v2sa-bench.png",
+      "summary": "Benchmark video-to-spatial audio generation across semantics, space, time, acoustics, and perceptual quality.",
+      "authors": "Saksham Singh Kushwaha, Kazuki Shimada, Koichi Saito, Takashi Shibuya, Yapeng Tian, Yuki Mitsufuji",
+      "venue": "arXiv, 2026.",
+      "links": [
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2611.40630"
+        },
+        {
+          "label": "Project Page",
+          "url": "https://sakshamsingh1.github.io/v2sa-bench_webpage/"
+        }
+      ],
+      "image_width": 405,
+      "image_height": 422,
+      "contribution": "lead"
+    },
+    {
+      "id": "gravity",
+      "title": "GRAVITY: Physically Grounded Audio-Visual Object Removal",
+      "image": "assets/publication-gravity.gif",
+      "summary": "Remove objects while generating the resulting visual interactions and sounds consistently with physics.",
+      "authors": "Zijun Cui, Weiguo Pian*, Kai Wang*, Saksham Singh Kushwaha*, Sayan Nag, Qi Chen, Kuldeep Kulkarni†, Yapeng Tian†",
+      "venue": "arXiv, 2026; PhysWorldAI NeurIPSW, 2026",
+      "links": [
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2612.00215"
+        },
+        {
+          "label": "Project Page",
+          "url": "https://zijuncui.com/GRAVITY/"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/ZijunCui02/GRAVITY"
+        },
+        {
+          "label": "Data",
+          "url": "https://huggingface.co/datasets/ZijunCui/IsaacWave"
+        }
+      ],
+      "image_width": 480,
+      "image_height": 270,
+      "contribution": "collaborative",
+      "image_still": "assets/publication-gravity-still.jpg"
+    },
+    {
+      "id": "object-wiper",
+      "title": "Object-WIPER: Training-Free Object and Associated Effect Removal in Videos",
+      "authors": "Saksham Singh Kushwaha, Sayan Nag, Yapeng Tian, Kuldeep Kulkarni",
+      "venue": "CVPR, 2026.",
+      "image": "assets/img/obj_wiper.gif",
+      "summary": "Remove objects and their associated visual effects from videos without task-specific training.",
+      "links": [
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2601.06391"
+        },
+        {
+          "label": "Project Page",
+          "url": "https://sakshamsingh1.github.io/object_wiper_webpage/"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/sakshamsingh1/object_wiper"
+        },
+        {
+          "label": "Data",
+          "url": "https://huggingface.co/datasets/sakshamsingh1/WIPER-bench"
+        },
+        {
+          "label": "Anno code",
+          "url": "https://github.com/sakshamsingh1/sam3_mask_annotation_tool"
+        },
+        {
+          "label": "Blog",
+          "url": "https://research.adobe.com/news/object-wiper-a-smarter-way-to-erase-objects-from-video/?linkId=100000420255640"
+        }
+      ],
+      "image_width": 320,
+      "image_height": 180,
+      "contribution": "lead",
+      "image_still": "assets/publication-object-wiper-still.jpg"
+    },
+    {
+      "id": "omnisonic",
+      "title": "OmniSonic: Towards Universal and Holistic Audio Generation from Video and Text",
+      "authors": "Weiguo Pian, Saksham Kushwaha, Zhimin Chen, Shijian Deng, Kai Wang, Yunhui Guo, Yapeng Tian",
+      "venue": "CVPR, 2026.",
+      "image": "assets/img/omnisonic.png",
+      "summary": "Generate holistic audio from video and text with a unified approach.",
+      "links": [
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2604.04348"
+        },
+        {
+          "label": "Project Page",
+          "url": "https://weiguopian.github.io/OmniSonic_webpage/"
+        }
+      ],
+      "image_width": 1734,
+      "image_height": 1158,
+      "contribution": "collaborative"
+    },
+    {
+      "id": "avrobustbench",
+      "title": "AVRobustBench: Benchmarking the Robustness of Audio-Visual Recognition Models at Test-Time",
+      "authors": "Sarthak Maharana, Saksham Kushwaha, Baoming Zhang, Adrian Rodriguez, Songtao Wei, Yapeng Tian, Yunhui Guo",
+      "venue": "NeurIPS D&B, 2025; DataMFM CVPRW, 2026.",
+      "image": "assets/publication-avrobustbench.png",
+      "summary": "Evaluate how audio-visual recognition models behave under test-time corruptions.",
+      "links": [
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2506.00358"
+        },
+        {
+          "label": "Project Page",
+          "url": "https://sarthaxxxxx.github.io/AVROBUSTBENCH/index.html"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/sarthaxxxxx/AVROBUSTBENCH"
+        },
+        {
+          "label": "Dataset",
+          "url": "https://huggingface.co/datasets/sakshamsingh1/av_robust_data/tree/main"
+        },
+        {
+          "label": "Demo",
+          "url": "https://www.youtube.com/watch?v=hYdcRO3BuIY&ab_channel=SarthakMaharana"
+        }
+      ],
+      "image_width": 1200,
+      "image_height": 675,
+      "contribution": "collaborative"
+    },
+    {
+      "id": "vintage",
+      "title": "VinTAGe: Joint Video and Text Conditioning for Holistic Audio Generation",
+      "authors": "Saksham Singh Kushwaha, Yapeng Tian",
+      "venue": "CVPR, 2025 & CVPR-Demo, 2025.",
+      "image": "assets/img/tv2a_arxiv.png",
+      "summary": "Generate sound aligned with video and language, including on-screen and off-screen events.",
+      "links": [
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2412.10768"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/sakshamsingh1/vintage_aud_gen"
+        },
+        {
+          "label": "Train Code",
+          "url": "https://github.com/sakshamsingh1/vintage_train_code"
+        },
+        {
+          "label": "Project Page",
+          "url": "https://sakshamsingh1.github.io/vintage/"
+        },
+        {
+          "label": "Demo",
+          "url": "https://www.youtube.com/watch?v=QmqWhUjPkJI&"
+        },
+        {
+          "label": "Poster",
+          "url": "assets/files/cvpr_vintage_poster.pdf"
+        }
+      ],
+      "image_width": 882,
+      "image_height": 537,
+      "contribution": "lead"
+    },
+    {
+      "id": "diff-sage",
+      "title": "Diff-SAGe: End-to-end spatial audio generation using diffusion models",
+      "authors": "Saksham Singh Kushwaha, Jianbo Ma, Mark Thomas, Yapeng Tian, Avery Bruni",
+      "venue": "International Conference on Acoustics, Speech, and Signal Processing (ICASSP), 2025.",
+      "image": "assets/img/diff-sage.jpg",
+      "summary": "Generate spatial audio with an end-to-end diffusion model.",
+      "links": [
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2410.11299"
+        },
+        {
+          "label": "Project Page",
+          "url": "https://sakshamsingh1.github.io/diff-sage/"
+        },
+        {
+          "label": "Demo",
+          "url": "https://www.youtube.com/watch?v=J-pBzCMyUKE"
+        },
+        {
+          "label": "Slides",
+          "url": "assets/files/icassp25_ppt.pdf"
+        },
+        {
+          "label": "Poster",
+          "url": "assets/files/icassp25_poster.pdf"
+        },
+        {
+          "label": "Presentation",
+          "url": "https://youtu.be/Qxa3EnA-Wq4"
+        }
+      ],
+      "image_width": 3392,
+      "image_height": 1369,
+      "contribution": "lead"
+    },
+    {
+      "id": "avdd",
+      "title": "Audio-Visual Dataset Distillation",
+      "authors": "Saksham Singh Kushwaha, Siva Vasireddy, Kai Wang, Yapeng Tian",
+      "venue": "Transactions on Machine Learning Research (TMLR), 2024.",
+      "image": "assets/img/avdd_tmlr.png",
+      "summary": "Distill audio-visual datasets into compact training sets.",
+      "links": [
+        {
+          "label": "PDF",
+          "url": "https://openreview.net/pdf?id=IJlbuSrXmk"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/sakshamsingh1/AVDD"
+        },
+        {
+          "label": "Video",
+          "url": "https://www.youtube.com/watch?v=SfXLu8D_K6o"
+        }
+      ],
+      "image_width": 1578,
+      "image_height": 772,
+      "contribution": "lead"
+    },
+    {
+      "id": "avdd-workshop",
+      "title": "Dataset distillation for audio-visual datasets",
+      "authors": "Saksham Singh Kushwaha, Siva Vasireddy, Kai Wang, Yapeng Tian",
+      "venue": "CVPR Sight and Sound Workshop (WSS), 2024.",
+      "image": "assets/img/AVDD_viz.jpg",
+      "summary": "Explore dataset distillation for audio-visual learning.",
+      "links": [
+        {
+          "label": "PDF",
+          "url": "https://sightsound.org/papers/2024/Kushwaha_Dataset_distillation_for_audio-visual_datasets.pdf"
+        },
+        {
+          "label": "Slides",
+          "url": "assets/files/WSS_AVDD.pdf"
+        }
+      ],
+      "image_width": 562,
+      "image_height": 379,
+      "contribution": "lead"
+    },
+    {
+      "id": "distance-estimation",
+      "title": "Sound Source Distance Estimation in Diverse and Dynamic Acoustic Conditions",
+      "authors": "Saksham Singh Kushwaha, Iran Roman, Magdalena Fuentes, Juan Pablo Bello",
+      "venue": "IEEE Workshop on Applications of Signal Processing to Audio and Acoustics (WASPAA), 2023.",
+      "image": "assets/img/sound_source.png",
+      "summary": "Estimate sound-source distance across changing acoustic conditions.",
+      "links": [
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2309.09288.pdf"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/sakshamsingh1/sound_distance_estimation"
+        },
+        {
+          "label": "Poster",
+          "url": "assets/files/waspaa23_poster.pdf"
+        },
+        {
+          "label": "Slides",
+          "url": "assets/files/waspaa_23_slides.pdf"
+        },
+        {
+          "label": "Video",
+          "url": "https://www.youtube.com/watch?v=9cNeFReyr6s&t=17s"
+        }
+      ],
+      "image_width": 465,
+      "image_height": 283,
+      "contribution": "lead"
+    },
+    {
+      "id": "sound-classification",
+      "title": "A multimodal prototypical approach for unsupervised sound classification",
+      "authors": "Saksham Singh Kushwaha, Magdalena Fuentes",
+      "venue": "INTERSPEECH 2023.",
+      "image": "assets/img/Prototype_approach.jpeg",
+      "summary": "Learn sound categories through a multimodal prototypical approach.",
+      "links": [
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2306.12300.pdf"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/sakshamsingh1/audio_text_proto"
+        },
+        {
+          "label": "Poster",
+          "url": "assets/files/interspeech23_poster.pdf"
+        }
+      ],
+      "image_width": 959,
+      "image_height": 340,
+      "contribution": "lead"
+    },
+    {
+      "id": "sound-localization",
+      "title": "Analyzing the effect of equal-angle spatial discretization on sound event localization and detection",
+      "authors": "Saksham Singh Kushwaha, Iran Roman, Juan Pablo Bello",
+      "venue": "Detection and Classification of Acoustic Scenes and Events(DCASE), 2022.",
+      "image": "assets/img/seld.png",
+      "summary": "Study how spatial discretization affects sound localization and detection.",
+      "links": [
+        {
+          "label": "PDF",
+          "url": "https://dcase.community/documents/workshop2022/proceedings/DCASE2022Workshop_Kushwaha_54.pdf"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/sakshamsingh1/dcase_seld_spatial_sampling_analysis"
+        },
+        {
+          "label": "Poster",
+          "url": "https://github.com/sakshamsingh1/dcase_seld_spatial_sampling_analysis/blob/main/ppt_and_poster/poster_final.pdf"
+        }
+      ],
+      "image_width": 167,
+      "image_height": 163,
+      "contribution": "lead"
+    }
+  ]
+}

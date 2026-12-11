@@ -1,0 +1,10 @@
+Profile icons:
+- Mail and File Text: Lucide, ISC license. https://lucide.dev/
+- Google Scholar: Simple Icons, CC0. https://simpleicons.org/
+- GitHub, LinkedIn, and Twitter: Font Awesome Free brand icons, CC BY 4.0. https://fontawesome.com/
+
+Company marks identify the corresponding employers. Sony and Zomato marks were sourced from Simple Icons; Adobe from the referenced Ziyang Chen website; ShareChat from its official website. Original shapes are retained.
+
+See the accompanying license files and the repository's CREDITS.md for sources.
+
+NVIDIA and Dolby marks: Simple Icons (CC0). IIT Delhi, NYU, and UT Dallas marks: official institution websites.

@@ -1,160 +1,40 @@
-# The Minimal Light Theme
+# Saksham Singh Kushwaha — academic website
 
-[![LICENSE](https://img.shields.io/github/license/yaoyao-liu/minimal-light?style=flat-square&logo=creative-commons&color=EF9421)](https://github.com/yaoyao-liu/minimal-light/blob/main/LICENSE)
+Static HTML, CSS, and JavaScript. No package installation, Ruby, Jekyll, or frontend build is required.
 
-\[[Demo the theme](https://minimal-light-theme.yliu.me/)\]  \[[简体中文](https://github.com/yaoyao-liu/minimal-light/blob/master/README_zh_Hans.md) | [繁體中文](https://github.com/yaoyao-liu/minimal-light/blob/master/README_zh_Hant.md) | [Deutsche](https://github.com/yaoyao-liu/minimal-light/blob/master/README_de.md)\]
- 
-*This is the source code of my homepage. I build this website based on [minimal](https://github.com/orderedlist/minimal).*
-<br>
-*Feel free to use and share the source code anywhere you like.*
+## Preview
 
-The latest version of my homepage is available here: [[link](https://github.com/yaoyao-liu/yaoyao-liu.github.io)]
-<br>
-A template for Max Planck Institute for Informatics is available here: [[link](https://github.com/yaoyao-liu/minimal-light-theme-mpi-inf)]
+Use Python 3.9 or newer:
 
-## Features
-
-- Simple and elegant personal homepage theme
-- Jekyll theme, automatically deployed by GitHub Pages
-- Basic search engine optimization
-- Mobile friendly
-- Supporting Markdown 
-- Supporting dark mode
-
-## Project Architecture
-
-```
-.
-├── _includes                    # the Markdown files for publications and services  
-├── _layouts                  
-|   └── homepage.html            #  the html template for the homepage 
-├── _sass                     
-|   └── minimal-light.scss       #  this file will be compiled into a CSS file to control the style of the page
-├── assets                       #  some files
-├── .gitignore                   #  this file specifies intentionally untracked files that Git should ignore
-├── CNAME                        #  the custom domain, will be used by GitHub page sevice
-├── Gemfile                      #  a RubyGems related file
-├── LICENSE                      #  the license file
-├── README.md                    #  the readme file (English)
-├── README_de.md                 #  the readme file (German)
-├── README_zh_Hans.md            #  the readme file (Simplified Chinese)
-├── README_zh_Hant.md            #  the readme file (Traditional Chinese)
-├── _config.yml                  #  the Jekyll configuration file, including some options of the page  
-└── index.md                     #  the content of the index page, using Markdown
+```sh
+python3 tools/serve.py
 ```
 
-## Usage
+Open http://127.0.0.1:8765. Choose another port with `--port 8766` if needed.
 
-### Using on GitHub 
+## Editing
 
-To use this theme, add the following to your repository's `_config.yml`:
+- `docs/index.html`: biography, news, research interests, experience, activities, and footer.
+- `docs/styles.css` and `docs/fonts.css`: responsive layout and locally hosted fonts.
+- `docs/app.js`: photo switching, research illustrations, employer tabs, and publication filters.
+- `data/publications.json`: publication records, contribution categories, links, and preview media.
 
-```yaml
-remote_theme: yaoyao-liu/minimal-light
+After editing publication data, regenerate the static markup:
+
+```sh
+python3 tools/render_publications.py
 ```
 
-Please note that adding the above line will directly apply all the default settings in this repository to yours.
+The JSON is the editable source; the generated HTML keeps all publications available without JavaScript. Lead shows first/co-first-authored papers. Collaborative contains GRAVITY, OmniSonic, and AVRobustBench. Animated GIF previews use still alternatives when reduced motion is requested. Update the CSS/JavaScript query version in `docs/index.html` after changing those assets.
 
-If you hope to edit any files (e.g., `index.md`), you still need to copy them to your repository.
+## GitHub Pages
 
-You may also fork this repository (or [use this repository as a template](https://docs.github.com/en/github/creating-cloning-and-archiving-repositories/creating-a-repository-from-a-template)) and change the name to `your-username.github.io`.
+This branch does not contain a deployment workflow. To publish it later, select **Settings → Pages → Deploy from a branch → redesign → /docs**. The `.nojekyll` file serves the prepared static files directly. This keeps the homepage at https://sakshamsingh1.github.io/.
 
-Then you need to enable the GitHub pages for that repository following the steps [here](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site#creating-your-site).
+The existing `main` branch retains the earlier website. Pushing this branch does not change the Pages publishing source.
 
-### Using Locally with Jekyll
+## Assets and existing links
 
-*You need to install [Ruby](https://www.ruby-lang.org/en/) and [Jekyll](https://jekyllrb.com/) fisrt.*
+Only referenced website assets, required attribution/license files, and existing public research downloads are included. The CV, slides, and posters remain under `docs/assets/files/` so published `/assets/files/...` URLs continue to work. Active original paper images reuse their established `/assets/img/...` paths. Download links use these public file paths instead of depending on the `main` branch's GitHub file viewer.
 
-Clone this repository:
-
-```bash
-git clone https://github.com/yaoyao-liu/minimal-light.git
-cd minimal-light
-```
-Install and run:
-
-```bash
-bundle install
-bundle exec jekyll server
-```
-View the live page using `localhost`:
-<http://localhost:4000>. You can get the html files in `_site` folder.
-
-## Customizing
-
-### Configuration variables
-
-The Minimal Light theme will respect the following variables, if set in your site's `_config.yml`:
-
-  ```yaml
-# Basic Information 
-title: Your Name
-position: Ph.D. Student
-affiliation: Your Affiliation
-email: yourname (at) example.edu
-
-# Search Engine Optimization (SEO)
-# The following information is used to improve the website traffic from search engines, e.g., Google.
-keywords: minimal light
-description: The Minimal Light is a simple and elegant jekyll theme for academic personal homepage.
-canonical: https://minimal-light-theme.yliu.me/
-
-# Links 
-# If you don't need one of them, you may delete the corresponding line.
-google_scholar: https://scholar.google.com/
-cv_link: files/Curriculum_Vitae.pdf
-github_link: https://github.com/
-linkedin: https://www.linkedin.com/
-twitter: https://twitter.com/
-
-# Images (e.g., your profile picture and your website's favicon) 
-# "favicon" and "favicon_dark" are used for the light and dark modes, respectively. 
-avatar: ./assets/img/avatar.png
-favicon: ./assets/img/favicon.png
-favicon_dark: ./assets/img/favicon-dark.png
-
-# Google Analytics ID
-# Please remove this if you don't use Google Analytics
-google_analytics: UA-111540567-4
-  ```
-### Editing `index.md`
-
-Create `index.md` and add your personal information (e.g., publications, research).
-
-### Stylesheet
-
-If you'd like to add your own custom styles:
-
-1. Create a file called `/assets/css/style.scss` in your site
-2. Add the following content to the top of the file, exactly as shown:
-
-    ```scss
-    ---
-    ---
-
-    @import "{{ site.theme }}";
-    ```
-3. Add any custom CSS (or Sass, including imports) you'd like immediately after the `@import` line
-
-### Layouts
-
-If you'd like to change the theme's HTML layout:
-
-1. [Copy the original template](https://github.com/yaoyao-liu/minimal-light/blob/master/_layouts/homepage.html) from the theme's repository<br />(*Pro-tip: click "raw" to make copying easier*)
-2. Create a file called `/_layouts/homepage.html` in your site
-3. Paste the default layout content copied in the first step
-4. Customize the layout as you'd like
-
-## License
-
-This work is licensed under a [Creative Commons Zero v1.0 Universal](https://github.com/yaoyao-liu/minimal-light/blob/master/LICENSE) License.
-
-## Acknowledgements
-
-Our project uses the source code from the following repositories:
-
-* [pages-themes/minimal](https://github.com/pages-themes/minimal)
-
-* [orderedlist/minimal](https://github.com/orderedlist/minimal)
-
-* [al-folio](https://github.com/alshedivat/al-folio)
+Draft snapshots, duplicate thumbnails, unused video previews, raw source-photo copies, old research SVGs, and the previous Jekyll theme are excluded. See [CREDITS.md](CREDITS.md) for asset sources and notices.
