@@ -1,5 +1,24 @@
 'use strict';
 
+// Switch the site theme without changing the visitor's OS preference.
+const themeToggle = document.getElementById('theme-toggle');
+if (themeToggle) {
+  const root = document.documentElement;
+  function applyTheme(dark) {
+    root.dataset.theme = dark ? 'dark' : 'light';
+    themeToggle.setAttribute('aria-pressed', String(dark));
+    themeToggle.title = dark ? 'Switch to light mode' : 'Switch to dark mode';
+  }
+  applyTheme(root.dataset.theme === 'dark');
+  themeToggle.hidden = false;
+  themeToggle.addEventListener('click', () => {
+    const dark = root.dataset.theme !== 'dark';
+    applyTheme(dark);
+    try { localStorage.setItem('site-theme', dark ? 'dark' : 'light'); }
+    catch (_) { /* The toggle still works when storage is unavailable. */ }
+  });
+}
+
 // Hover and keyboard focus animate concepts; taps play them briefly too.
 for (const visual of document.querySelectorAll('.research-visual')) {
   let stopAnimation;
