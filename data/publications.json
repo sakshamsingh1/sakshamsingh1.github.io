@@ -33,7 +33,7 @@
     {
       "id": "v2sa-bench",
       "title": "V2SA-Bench: A Source-Aware Benchmark for Video-to-Spatial Audio Generation",
-      "image": "assets/publication-v2sa-bench.png",
+      "image": "assets/publication-v2sa-bench.gif",
       "summary": "Benchmark video-to-spatial audio generation across semantics, space, time, acoustics, and perceptual quality.",
       "authors": "Saksham Singh Kushwaha, Kazuki Shimada, Koichi Saito, Takashi Shibuya, Yapeng Tian, Yuki Mitsufuji",
       "venue": "ICLR, 2027.",
