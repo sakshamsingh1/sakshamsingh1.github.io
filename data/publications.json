@@ -266,6 +266,10 @@
         {
           "label": "Video",
           "url": "https://www.youtube.com/watch?v=SfXLu8D_K6o"
+        },
+        {
+          "label": "Data",
+          "url": "https://huggingface.co/datasets/sakshamsingh1/AVDD_data"
         }
       ],
       "image_width": 1578,
